@@ -1,1 +1,1 @@
-Welcome to the defibrillator wiki!
+Welcome to the Defibrillator wiki!
